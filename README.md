@@ -1,6 +1,5 @@
-# SBS Family – Smart Transport Management System
+# Smart Transport Management System
 
-**Owners shown in the application:** ARUL · VENKATESH · GURU  
 **Stack:** React 18 + Vite, Java 21 + Spring Boot 3, Spring Security/JWT, PostgreSQL 16.
 
 This is an extensible full-stack project starter. It connects the React forms to Spring Boot REST endpoints and PostgreSQL. It is not represented as a certified, audited production system: real payment settlement, hardware, biometric identity matching, compliance/legal review, backups and deployment hardening must be completed and tested with the actual providers/devices.
